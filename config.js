@@ -1,4 +1,4 @@
 console.log("config.js update");
-console.log("version21");
-console.log("Hello world!");
-console.log("Come to me");
+console.log("version13");
+console.log("Hello world13!");
+console.log("Come to me 12");
